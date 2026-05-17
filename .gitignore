@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runs / checkpoints
+runs/
+wandb/
+
+# PyTorch / Ultralytics weights（体积较大且可在线下载）
+*.pt
+
+# Data (首次运行会自动下载，体积较大：建议不要上传 GitHub）
+data/
+
+# Local dataset yaml（含本机绝对路径）
+task2/datasets/visdrone.local.yaml
+
+# Credentials
+kaggle.json
+**/kaggle.json
+
+# Env
+.venv/
+venv/
+.env

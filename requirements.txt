@@ -1,0 +1,17 @@
+# 任务1 分类微调（PyTorch）
+# 若你已安装与 CUDA 匹配的 torch，请用官方索引安装对应 torchvision，例如：
+#   pip install torchvision --index-url https://download.pytorch.org/whl/cu130
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.23.0
+Pillow>=9.0.0
+tqdm>=4.65.0
+
+# 可选：实验记录（作业要求 wandb 或 swanlab 截图二选一即可）
+wandb>=0.16.0
+# swanlab>=0.3.0
+
+# 任务2：YOLOv8（Ultralytics）+ OpenCV（视频导出/拼图）
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+lap>=0.5.12

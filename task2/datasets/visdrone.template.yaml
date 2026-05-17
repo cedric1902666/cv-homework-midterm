@@ -1,0 +1,29 @@
+# YOLOv8（Ultralytics）数据集配置文件
+#
+# 使用步骤：
+# 1) 按 README 解压 Kaggle VisDrone；
+# 2) 运行 `python task2/convert_visdrone_to_yolo.py`（分别导出 train / val）
+#    最终目录形如：
+#      <YOUR_ROOT>/images/train/*.jpg
+#      <YOUR_ROOT>/labels/train/*.txt
+#      <YOUR_ROOT>/images/val/*.jpg
+#      <YOUR_ROOT>/labels/val/*.txt
+# 3) 把下面 `path` 改成 `<YOUR_ROOT>` 的绝对路径（推荐），或相对本 yaml 的稳定相对路径；
+# 4) `python task2/train_yolo.py --data task2/datasets/visdrone.template.yaml`.
+
+path: REPLACE_ME_WITH_ABS_PATH_TO_YOLO_ROOT
+train: images/train
+val: images/val
+
+nc: 10
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
